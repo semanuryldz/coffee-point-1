@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ANASAYFA</title>
+    <!-- ! fontawesome CSS CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- ! External CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="anasayfa">
+      <!-- ! Navbar alanı -->
+      <header>
+        <a href="index.html">
+          <img src="img/logo.jpg" alt="logo" />
+        </a>
+        <nav>
+          <li><a href="index.html"> Anasayfa</a></li>
+          <li><a href="hakkımızda.html"> Hakkımızda</a></li>
+          <li><a href="menu.html"> Menü</a></li>
+          <li><a href="blog.html"> Blog</a></li>
+          <li><a href="iletisim.html"> İletişim</a></li>
+        </nav>
+      </header>
+      <!-- ! Anasayfa İçindeki Kontent -->
+      <div class="content">
+        <h2>COFFEE POINT</h2>
+        <p>Keyifli Vakit Geçirmek İsteyenlerin Buluşma Noktası..</p>
+        <a href="menu.html">Menü</a>
+      </div>
+
+      <!--  ! Tüm Sayfalarda Ortak Olan Whatsapp İconu İçin -->
+      <div class="wp">
+        <i class="fa-brands fa-whatsapp"></i>
+      </div>
+    </div>
+
+    <!-- ! Anasayfa Altındaki Öne Çıkanlar Bölümü -->
+    <div class="product">
+      <h3>Öne Çıkan Ürünlerimiz</h3>
+      <div class="product-items">
+        <div class="items">
+          <img class="resim" src="img/kahve.jpg" alt="Kahve" />
+          <div class="overlay">
+            <h4>Damla Sakızlı Türk Kahvesi</h4>
+            <p>120.00₺</p>
+          </div>
+        </div>
+        <div class="items">
+          <img class="resim" src="img/waffle.jpg" alt="Kahve" />
+          <div class="overlay">
+            <h4>Waffle Çeşitleri</h4>
+            <p>180.00₺</p>
+          </div>
+        </div>
+        <div class="items">
+          <img class="resim" src="img/tiramisu.jpg" alt="Kahve" />
+          <div class="overlay">
+            <h4>Tiramisu</h4>
+            <p>200.00₺</p>
+          </div>
+        </div>
+      </div>
+      <div class="btn-ürünlerimiz">
+        <a href="menu.html">Tümünü Gör</a>
+      </div>
+    </div>
+    <!-- ! Anasayfa Altındaki Blog Bölümü -->
+    <div class="section-blog">
+      <h3>Blog</h3>
+      <div class="section-blog-items">
+        <div class="blog-product">
+          <img class="resim" src="img/blog1.jpg" alt="fotoğraf yüklenemedi" />
+          <div class="box">
+            <p>Türk Kahvesiyle İlgili 5 Kitap</p>
+            <a href="#">Tamamını Okumak İçin Tıklayınız</a>
+          </div>
+        </div>
+        <div class="blog-product">
+          <img class="resim" src="img/blog3.jpg" alt="fotoğraf yüklenemedi" />
+          <div class="box">
+            <p>Türk kahvesinin Sağlık Üzerindeki Etkileri</p>
+            <a href="#">Tamamını Okumak İçin Tıklayınız</a>
+          </div>
+        </div>
+        <div class="blog-product">
+          <img class="resim" src="img/blog2.jpg" alt="fotoğraf yüklenemedi" />
+          <div class="box">
+            <p>Bol Köpüklü Türk Kahvesinin Sırları</p>
+            <a href="#">Tamamını Okumak İçin Tıklayınız</a>
+          </div>
+        </div>
+      </div>
+      <div class="btn-ürünlerimiz">
+        <a href="blog.html">Tümünü Gör</a>
+      </div>
+    </div>
+
+    <!-- ! Tüm Sayfalarda Ortak Olarak Kullanacağım Footer Tasarımı -->
+    <footer>
+      <div class="footer-content">
+        <div class="left">
+          <h3>KURUMSAL</h3>
+          <ul class="footer-list">
+            <li><a href="index.html">Anasayfa</a></li>
+            <li><a href="hakkımızda.html">Hakkımızda</a></li>
+            <li><a href="menu.html">Menü</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+            <li><a href="hakkımızda.html">Ekibimiz</a></li>
+            <li><a href="#">Misyonumuz</a></li>
+            <li><a href="#">Vizyonumuz</a></li>
+          </ul>
+        </div>
+        <div class="center">
+          <a href="index.html">
+            <img style="width: 70px" src="img/logo.jpg" alt="" />
+          </a>
+          <h3>
+            YENİLİKLERDEN <br />
+            HABERDAR OLUN
+          </h3>
+          <form action="">
+            <input
+              class="footer-input"
+              type="text"
+              placeholder="Email giriniz"
+            />
+          </form>
+          <div class="social-media">
+            <div class="facebook">
+              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            </div>
+            <div class="instagram">
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <div class="youtube">
+              <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="right">
+          <h3>İLETİŞİM</h3>
+          <p>
+            Mavişehir, 2040. Sk. No:104, 35540 <br />
+            Karşıyaka/İzmir <br />
+            Sakarya, Kıbrıs Şehitleri Cd. No:46, 17200 <br />
+            Biga/Çanakkale <br />
+            +(90) 517 117 17 17 <br />
+            +(90) 517 118 18 18 <br />
+            coffeepoint@gmail.com <br />
+            info@coffeepoint.com
+          </p>
+        </div>
+      </div>
+    </footer>
+    <div class="tasarimci">
+      <p>Created By Semanur Yıldız | All Rigths Reserved</p>
+    </div>
+  </body>
+</html>
